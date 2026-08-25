@@ -29,10 +29,16 @@ public class HelloController {
     @GetMapping("/hello")
     public String sayHelloPaam(@RequestParam String name){
 
-        logger.debug("Sayhello RequestParam method called");
-        logger.info("Sayhello RequestParam method called"+ name);
+        try {
+            logger.debug("Sayhello RequestParam method called");
+            logger.info("Sayhello RequestParam method called" + name);
 
-        return "Hello welcome "+name;
+            return "Hello welcome " + name;
+
+        }catch(Exception e){
+
+            return "Sorry some exeption occured " + e.getMessage();
+        }
     }
 
 
