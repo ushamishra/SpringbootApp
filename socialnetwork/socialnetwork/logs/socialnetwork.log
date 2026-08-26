@@ -1,21 +1,27 @@
-2026-08-25T16:21:43.817+05:30  INFO 3400 --- [socialnetwork] [main] c.a.s.SocialnetworkApplication           : Starting SocialnetworkApplication using Java 24.0.1 with PID 3400 (D:\SoftwareTraining\SpringbootTraining\SpringbootApp\socialnetwork\socialnetwork\target\classes started by HP in D:\SoftwareTraining\SpringbootTraining\SpringbootApp\socialnetwork\socialnetwork)
-2026-08-25T16:21:43.826+05:30 DEBUG 3400 --- [socialnetwork] [main] c.a.s.SocialnetworkApplication           : Running with Spring Boot v4.1.0, Spring v7.0.8
-2026-08-25T16:21:43.827+05:30  INFO 3400 --- [socialnetwork] [main] c.a.s.SocialnetworkApplication           : No active profile set, falling back to 1 default profile: "default"
-2026-08-25T16:21:45.826+05:30  INFO 3400 --- [socialnetwork] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-08-25T16:21:45.948+05:30  INFO 3400 --- [socialnetwork] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 92 ms. Found 1 JPA repository interface.
-2026-08-25T16:21:47.712+05:30  INFO 3400 --- [socialnetwork] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
-2026-08-25T16:21:47.764+05:30  INFO 3400 --- [socialnetwork] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-08-25T16:21:47.765+05:30  INFO 3400 --- [socialnetwork] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.22]
-2026-08-25T16:21:47.934+05:30  INFO 3400 --- [socialnetwork] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 3944 ms
-2026-08-25T16:21:48.652+05:30 DEBUG 3400 --- [socialnetwork] [main] o.s.w.f.ServerHttpObservationFilter      : Filter 'webMvcObservationFilter' configured for use
-2026-08-25T16:21:49.479+05:30  INFO 3400 --- [socialnetwork] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
-2026-08-25T16:21:49.689+05:30  INFO 3400 --- [socialnetwork] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.1.Final
-2026-08-25T16:21:51.120+05:30  INFO 3400 --- [socialnetwork] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-08-25T16:21:51.199+05:30  INFO 3400 --- [socialnetwork] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2026-08-25T16:21:51.583+05:30  INFO 3400 --- [socialnetwork] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4583b617
-2026-08-25T16:21:51.585+05:30  INFO 3400 --- [socialnetwork] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2026-08-25T16:21:51.694+05:30  WARN 3400 --- [socialnetwork] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
-2026-08-25T16:21:51.736+05:30  INFO 3400 --- [socialnetwork] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+2026-08-26T12:32:31.762+05:30  WARN 15676 --- [socialnetwork] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15h59m46s633ms881µs).
+2026-08-26T12:33:09.811+05:30  INFO 15676 --- [socialnetwork] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-08-26T12:33:09.826+05:30  INFO 15676 --- [socialnetwork] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-08-26T12:33:09.839+05:30  INFO 15676 --- [socialnetwork] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-08-26T12:33:09.844+05:30  INFO 15676 --- [socialnetwork] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-08-26T12:33:09.850+05:30  INFO 15676 --- [socialnetwork] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-08-26T12:53:22.884+05:30  INFO 20148 --- [socialnetwork] [main] c.a.s.SocialnetworkApplication           : Starting SocialnetworkApplication using Java 24.0.1 with PID 20148 (D:\SoftwareTraining\SpringbootTraining\SpringbootApp\socialnetwork\socialnetwork\target\classes started by HP in D:\SoftwareTraining\SpringbootTraining\SpringbootApp\socialnetwork\socialnetwork)
+2026-08-26T12:53:22.888+05:30 DEBUG 20148 --- [socialnetwork] [main] c.a.s.SocialnetworkApplication           : Running with Spring Boot v4.1.0, Spring v7.0.8
+2026-08-26T12:53:22.889+05:30  INFO 20148 --- [socialnetwork] [main] c.a.s.SocialnetworkApplication           : No active profile set, falling back to 1 default profile: "default"
+2026-08-26T12:53:24.199+05:30  INFO 20148 --- [socialnetwork] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-08-26T12:53:24.281+05:30  INFO 20148 --- [socialnetwork] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 59 ms. Found 1 JPA repository interface.
+2026-08-26T12:53:25.132+05:30  INFO 20148 --- [socialnetwork] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-08-26T12:53:25.156+05:30  INFO 20148 --- [socialnetwork] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-08-26T12:53:25.157+05:30  INFO 20148 --- [socialnetwork] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-08-26T12:53:25.239+05:30  INFO 20148 --- [socialnetwork] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 2271 ms
+2026-08-26T12:53:25.449+05:30 DEBUG 20148 --- [socialnetwork] [main] o.s.w.f.ServerHttpObservationFilter      : Filter 'webMvcObservationFilter' configured for use
+2026-08-26T12:53:25.665+05:30  INFO 20148 --- [socialnetwork] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-08-26T12:53:25.784+05:30  INFO 20148 --- [socialnetwork] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.1.Final
+2026-08-26T12:53:26.456+05:30  INFO 20148 --- [socialnetwork] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-08-26T12:53:26.508+05:30  INFO 20148 --- [socialnetwork] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-08-26T12:53:26.705+05:30  INFO 20148 --- [socialnetwork] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2474df51
+2026-08-26T12:53:26.707+05:30  INFO 20148 --- [socialnetwork] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-08-26T12:53:26.784+05:30  WARN 20148 --- [socialnetwork] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-08-26T12:53:26.820+05:30  INFO 20148 --- [socialnetwork] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
 	Database JDBC URL [jdbc:mysql://localhost:3306/socialnetworksite?useSSL=false&serverTimezone=UTC]
 	Database driver: MySQL Connector/J
 	Database dialect: MySQLDialect
@@ -27,64 +33,40 @@
 	Pool: DataSourceConnectionProvider
 	Minimum pool size: undefined/unknown
 	Maximum pool size: undefined/unknown
-2026-08-25T16:21:53.485+05:30  INFO 3400 --- [socialnetwork] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-08-25T16:21:53.587+05:30  INFO 3400 --- [socialnetwork] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-08-25T16:21:53.841+05:30  INFO 3400 --- [socialnetwork] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
-2026-08-25T16:21:54.250+05:30  WARN 3400 --- [socialnetwork] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2026-08-25T16:21:54.722+05:30 DEBUG 3400 --- [socialnetwork] [main] s.w.s.m.m.a.RequestMappingHandlerMapping : 5 mappings in 'requestMappingHandlerMapping'
-2026-08-25T16:21:54.783+05:30 DEBUG 3400 --- [socialnetwork] [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
-2026-08-25T16:21:54.847+05:30 DEBUG 3400 --- [socialnetwork] [main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 2 RequestBodyAdvice, 1 ResponseBodyAdvice
-2026-08-25T16:21:54.990+05:30 DEBUG 3400 --- [socialnetwork] [main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 1 @ExceptionHandler, 1 ResponseBodyAdvice
-2026-08-25T16:21:55.575+05:30  INFO 3400 --- [socialnetwork] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
-2026-08-25T16:21:55.773+05:30  INFO 3400 --- [socialnetwork] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
-2026-08-25T16:21:55.797+05:30  INFO 3400 --- [socialnetwork] [main] c.a.s.SocialnetworkApplication           : Started SocialnetworkApplication in 12.983 seconds (process running for 15.096)
-2026-08-25T16:22:02.957+05:30  INFO 3400 --- [socialnetwork] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2026-08-25T16:22:02.958+05:30  INFO 3400 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2026-08-25T16:22:02.958+05:30 DEBUG 3400 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected StandardServletMultipartResolver
-2026-08-25T16:22:02.959+05:30 DEBUG 3400 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected AcceptHeaderLocaleResolver
-2026-08-25T16:22:02.960+05:30 DEBUG 3400 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@35d62807
-2026-08-25T16:22:02.961+05:30 DEBUG 3400 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.support.SessionFlashMapManager@689fcf08
-2026-08-25T16:22:02.962+05:30 DEBUG 3400 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
-2026-08-25T16:22:02.962+05:30  INFO 3400 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 4 ms
-2026-08-25T16:22:02.994+05:30 DEBUG 3400 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : POST "/registeruser", parameters={}
-2026-08-25T16:22:03.011+05:30 DEBUG 3400 --- [socialnetwork] [http-nio-8080-exec-1] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.abc.socialnetwork.controller.UserController#addUser(UserData)
-2026-08-25T16:22:03.259+05:30 DEBUG 3400 --- [socialnetwork] [http-nio-8080-exec-1] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to [UserData(user_id=0, name=Rakesh, address=cdbjhcdb: UK, phNo=3872sadbh8738, hobbies=[Music, Gardening (truncated)...]
-2026-08-25T16:22:03.401+05:30 TRACE 3400 --- [socialnetwork] [http-nio-8080-exec-1] org.hibernate.orm.jdbc.bind              : binding parameter (1:VARCHAR) <- [cdbjhcdb: UK]
-2026-08-25T16:22:03.402+05:30 TRACE 3400 --- [socialnetwork] [http-nio-8080-exec-1] org.hibernate.orm.jdbc.bind              : binding parameter (2:JSON_ARRAY) <- [[Music, Gardening]]
-2026-08-25T16:22:03.409+05:30 TRACE 3400 --- [socialnetwork] [http-nio-8080-exec-1] org.hibernate.orm.jdbc.bind              : binding parameter (3:VARCHAR) <- [Rakesh]
-2026-08-25T16:22:03.409+05:30 TRACE 3400 --- [socialnetwork] [http-nio-8080-exec-1] org.hibernate.orm.jdbc.bind              : binding parameter (4:VARCHAR) <- [hhjkdsdfjk@123]
-2026-08-25T16:22:03.409+05:30 TRACE 3400 --- [socialnetwork] [http-nio-8080-exec-1] org.hibernate.orm.jdbc.bind              : binding parameter (5:VARCHAR) <- [3872sadbh8738]
-2026-08-25T16:22:03.411+05:30 TRACE 3400 --- [socialnetwork] [http-nio-8080-exec-1] org.hibernate.orm.jdbc.bind              : binding parameter (6:VARCHAR) <- [arun123]
-2026-08-25T16:22:03.411+05:30 TRACE 3400 --- [socialnetwork] [http-nio-8080-exec-1] org.hibernate.orm.jdbc.bind              : binding parameter (7:BIGINT) <- [452]
-2026-08-25T16:22:04.554+05:30  WARN 3400 --- [socialnetwork] [http-nio-8080-exec-1] org.hibernate.orm.jdbc.error             : HHH000247: ErrorCode: 1062, SQLState: 23000
-2026-08-25T16:22:04.555+05:30  WARN 3400 --- [socialnetwork] [http-nio-8080-exec-1] org.hibernate.orm.jdbc.error             : Duplicate entry '3872sadbh8738' for key 'user_data.unique_contact'
-2026-08-25T16:22:04.603+05:30 DEBUG 3400 --- [socialnetwork] [http-nio-8080-exec-1] .m.m.a.ExceptionHandlerExceptionResolver : Using @ExceptionHandler com.abc.socialnetwork.exceptionhandler.GlobalExceptionHandler#handleDataIntegrityViolation(DataIntegrityViolationException, WebRequest)
-2026-08-25T16:22:04.621+05:30 DEBUG 3400 --- [socialnetwork] [http-nio-8080-exec-1] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
-2026-08-25T16:22:04.624+05:30 DEBUG 3400 --- [socialnetwork] [http-nio-8080-exec-1] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [{timestamp=2026-08-25T10:52:04.605184Z, status=409, error=Duplicate entry, message=A record with thi (truncated)...]
-2026-08-25T16:22:04.678+05:30 DEBUG 3400 --- [socialnetwork] [http-nio-8080-exec-1] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.dao.DataIntegrityViolationException: could not execute statement [Duplicate entry '3872sadbh8738' for key 'user_data.unique_contact'] [insert into user_data (address,hobbies,name,password,contact_number,user_name,user_id) values (?,cast(? as json),?,?,?,?,?)]; SQL [insert into user_data (address,hobbies,name,password,contact_number,user_name,user_id) values (?,cast(? as json),?,?,?,?,?)]; constraint [user_data.unique_contact]]
-2026-08-25T16:22:04.681+05:30 DEBUG 3400 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed 409 CONFLICT
-2026-08-25T16:29:01.813+05:30  INFO 3400 --- [socialnetwork] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
-2026-08-25T16:29:01.833+05:30  INFO 3400 --- [socialnetwork] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
-2026-08-25T16:29:01.855+05:30  INFO 3400 --- [socialnetwork] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2026-08-25T16:29:01.868+05:30  INFO 3400 --- [socialnetwork] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
-2026-08-25T16:32:36.103+05:30  INFO 20472 --- [socialnetwork] [main] c.a.s.SocialnetworkApplication           : Starting SocialnetworkApplication using Java 24.0.1 with PID 20472 (D:\SoftwareTraining\SpringbootTraining\SpringbootApp\socialnetwork\socialnetwork\target\classes started by HP in D:\SoftwareTraining\SpringbootTraining\SpringbootApp\socialnetwork\socialnetwork)
-2026-08-25T16:32:36.109+05:30 DEBUG 20472 --- [socialnetwork] [main] c.a.s.SocialnetworkApplication           : Running with Spring Boot v4.1.0, Spring v7.0.8
-2026-08-25T16:32:36.111+05:30  INFO 20472 --- [socialnetwork] [main] c.a.s.SocialnetworkApplication           : No active profile set, falling back to 1 default profile: "default"
-2026-08-25T16:32:38.749+05:30  INFO 20472 --- [socialnetwork] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-08-25T16:32:38.950+05:30  INFO 20472 --- [socialnetwork] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 150 ms. Found 1 JPA repository interface.
-2026-08-25T16:32:41.175+05:30  INFO 20472 --- [socialnetwork] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
-2026-08-25T16:32:41.833+05:30  INFO 20472 --- [socialnetwork] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-08-25T16:32:41.834+05:30  INFO 20472 --- [socialnetwork] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.22]
-2026-08-25T16:32:42.200+05:30  INFO 20472 --- [socialnetwork] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 5839 ms
-2026-08-25T16:32:42.654+05:30 DEBUG 20472 --- [socialnetwork] [main] o.s.w.f.ServerHttpObservationFilter      : Filter 'webMvcObservationFilter' configured for use
-2026-08-25T16:32:43.091+05:30  INFO 20472 --- [socialnetwork] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
-2026-08-25T16:32:43.275+05:30  INFO 20472 --- [socialnetwork] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.1.Final
-2026-08-25T16:32:44.595+05:30  INFO 20472 --- [socialnetwork] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-08-25T16:32:44.659+05:30  INFO 20472 --- [socialnetwork] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2026-08-25T16:32:45.034+05:30  INFO 20472 --- [socialnetwork] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@f42336c
-2026-08-25T16:32:45.037+05:30  INFO 20472 --- [socialnetwork] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2026-08-25T16:32:45.125+05:30  WARN 20472 --- [socialnetwork] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
-2026-08-25T16:32:45.158+05:30  INFO 20472 --- [socialnetwork] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+2026-08-26T12:53:27.852+05:30  INFO 20148 --- [socialnetwork] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-08-26T12:53:27.912+05:30  INFO 20148 --- [socialnetwork] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-08-26T12:53:28.024+05:30  INFO 20148 --- [socialnetwork] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-08-26T12:53:28.233+05:30  WARN 20148 --- [socialnetwork] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-08-26T12:53:28.466+05:30 DEBUG 20148 --- [socialnetwork] [main] s.w.s.m.m.a.RequestMappingHandlerMapping : 8 mappings in 'requestMappingHandlerMapping'
+2026-08-26T12:53:28.502+05:30 DEBUG 20148 --- [socialnetwork] [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2026-08-26T12:53:28.534+05:30 DEBUG 20148 --- [socialnetwork] [main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 2 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-08-26T12:53:28.589+05:30 DEBUG 20148 --- [socialnetwork] [main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 1 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-08-26T12:53:28.900+05:30  INFO 20148 --- [socialnetwork] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-08-26T12:53:29.035+05:30  INFO 20148 --- [socialnetwork] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-08-26T12:53:29.044+05:30  INFO 20148 --- [socialnetwork] [main] c.a.s.SocialnetworkApplication           : Started SocialnetworkApplication in 6.938 seconds (process running for 7.6)
+2026-08-26T12:59:25.827+05:30  INFO 20148 --- [socialnetwork] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-08-26T12:59:25.840+05:30  INFO 20148 --- [socialnetwork] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-08-26T12:59:25.847+05:30  INFO 20148 --- [socialnetwork] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-08-26T12:59:25.853+05:30  INFO 20148 --- [socialnetwork] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-08-26T12:59:25.872+05:30  INFO 20148 --- [socialnetwork] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-08-26T16:20:09.689+05:30  INFO 16332 --- [socialnetwork] [main] c.a.s.SocialnetworkApplication           : Starting SocialnetworkApplication using Java 24.0.1 with PID 16332 (D:\SoftwareTraining\SpringbootTraining\SpringbootApp\socialnetwork\socialnetwork\target\classes started by HP in D:\SoftwareTraining\SpringbootTraining\SpringbootApp\socialnetwork\socialnetwork)
+2026-08-26T16:20:09.700+05:30 DEBUG 16332 --- [socialnetwork] [main] c.a.s.SocialnetworkApplication           : Running with Spring Boot v4.1.0, Spring v7.0.8
+2026-08-26T16:20:09.702+05:30  INFO 16332 --- [socialnetwork] [main] c.a.s.SocialnetworkApplication           : No active profile set, falling back to 1 default profile: "default"
+2026-08-26T16:20:13.254+05:30  INFO 16332 --- [socialnetwork] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-08-26T16:20:13.455+05:30  INFO 16332 --- [socialnetwork] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 158 ms. Found 1 JPA repository interface.
+2026-08-26T16:20:15.920+05:30  INFO 16332 --- [socialnetwork] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-08-26T16:20:15.974+05:30  INFO 16332 --- [socialnetwork] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-08-26T16:20:15.975+05:30  INFO 16332 --- [socialnetwork] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-08-26T16:20:16.243+05:30  INFO 16332 --- [socialnetwork] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 6224 ms
+2026-08-26T16:20:16.905+05:30 DEBUG 16332 --- [socialnetwork] [main] o.s.w.f.ServerHttpObservationFilter      : Filter 'webMvcObservationFilter' configured for use
+2026-08-26T16:20:17.709+05:30  INFO 16332 --- [socialnetwork] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-08-26T16:20:18.093+05:30  INFO 16332 --- [socialnetwork] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.1.Final
+2026-08-26T16:20:20.198+05:30  INFO 16332 --- [socialnetwork] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-08-26T16:20:20.314+05:30  INFO 16332 --- [socialnetwork] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-08-26T16:20:20.967+05:30  INFO 16332 --- [socialnetwork] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5fb514c2
+2026-08-26T16:20:20.973+05:30  INFO 16332 --- [socialnetwork] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-08-26T16:20:21.130+05:30  WARN 16332 --- [socialnetwork] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-08-26T16:20:21.205+05:30  INFO 16332 --- [socialnetwork] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
 	Database JDBC URL [jdbc:mysql://localhost:3306/socialnetworksite?useSSL=false&serverTimezone=UTC]
 	Database driver: MySQL Connector/J
 	Database dialect: MySQLDialect
@@ -96,107 +78,62 @@
 	Pool: DataSourceConnectionProvider
 	Minimum pool size: undefined/unknown
 	Maximum pool size: undefined/unknown
-2026-08-25T16:32:46.974+05:30  INFO 20472 --- [socialnetwork] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-08-25T16:32:47.065+05:30  INFO 20472 --- [socialnetwork] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-08-25T16:32:47.267+05:30  INFO 20472 --- [socialnetwork] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
-2026-08-25T16:32:47.597+05:30  WARN 20472 --- [socialnetwork] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2026-08-25T16:32:48.037+05:30 DEBUG 20472 --- [socialnetwork] [main] s.w.s.m.m.a.RequestMappingHandlerMapping : 6 mappings in 'requestMappingHandlerMapping'
-2026-08-25T16:32:48.097+05:30 DEBUG 20472 --- [socialnetwork] [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
-2026-08-25T16:32:48.162+05:30 DEBUG 20472 --- [socialnetwork] [main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 2 RequestBodyAdvice, 1 ResponseBodyAdvice
-2026-08-25T16:32:48.335+05:30 DEBUG 20472 --- [socialnetwork] [main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 1 @ExceptionHandler, 1 ResponseBodyAdvice
-2026-08-25T16:32:49.084+05:30  INFO 20472 --- [socialnetwork] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
-2026-08-25T16:32:49.383+05:30  INFO 20472 --- [socialnetwork] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
-2026-08-25T16:32:49.408+05:30  INFO 20472 --- [socialnetwork] [main] c.a.s.SocialnetworkApplication           : Started SocialnetworkApplication in 14.496 seconds (process running for 15.632)
-2026-08-25T16:34:45.983+05:30  INFO 20472 --- [socialnetwork] [http-nio-8080-exec-3] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2026-08-25T16:34:45.985+05:30  INFO 20472 --- [socialnetwork] [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2026-08-25T16:34:45.987+05:30 DEBUG 20472 --- [socialnetwork] [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Detected StandardServletMultipartResolver
-2026-08-25T16:34:45.987+05:30 DEBUG 20472 --- [socialnetwork] [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Detected AcceptHeaderLocaleResolver
-2026-08-25T16:34:45.990+05:30 DEBUG 20472 --- [socialnetwork] [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@75c30a4f
-2026-08-25T16:34:45.991+05:30 DEBUG 20472 --- [socialnetwork] [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.support.SessionFlashMapManager@3ef4a8fb
-2026-08-25T16:34:45.993+05:30 DEBUG 20472 --- [socialnetwork] [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
-2026-08-25T16:34:45.993+05:30  INFO 20472 --- [socialnetwork] [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Completed initialization in 7 ms
-2026-08-25T16:34:46.043+05:30 DEBUG 20472 --- [socialnetwork] [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : GET "/getAllUsers", parameters={}
-2026-08-25T16:34:46.067+05:30 DEBUG 20472 --- [socialnetwork] [http-nio-8080-exec-3] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.abc.socialnetwork.controller.UserController#getUsers()
-2026-08-25T16:34:46.906+05:30 DEBUG 20472 --- [socialnetwork] [http-nio-8080-exec-3] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
-2026-08-25T16:34:46.918+05:30 DEBUG 20472 --- [socialnetwork] [http-nio-8080-exec-3] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [[UserData(user_id=153, name=Rakesh, address=cdbjhcdb: UK, phNo=3872sadbh8738, hobbies=[Music, Garden (truncated)...]
-2026-08-25T16:34:47.129+05:30 DEBUG 20472 --- [socialnetwork] [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
-2026-08-25T16:35:30.868+05:30 DEBUG 20472 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : POST "/registeruser", parameters={}
-2026-08-25T16:35:30.869+05:30 DEBUG 20472 --- [socialnetwork] [http-nio-8080-exec-1] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.abc.socialnetwork.controller.UserController#addUser(UserData)
-2026-08-25T16:35:30.970+05:30 DEBUG 20472 --- [socialnetwork] [http-nio-8080-exec-1] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to [UserData(user_id=0, name=Somya, address=cdbjhcdb: UK, phNo=873478, hobbies=[Music, Gardening], userN (truncated)...]
-2026-08-25T16:35:31.095+05:30 TRACE 20472 --- [socialnetwork] [http-nio-8080-exec-1] org.hibernate.orm.jdbc.bind              : binding parameter (1:VARCHAR) <- [cdbjhcdb: UK]
-2026-08-25T16:35:31.097+05:30 TRACE 20472 --- [socialnetwork] [http-nio-8080-exec-1] org.hibernate.orm.jdbc.bind              : binding parameter (2:JSON_ARRAY) <- [[Music, Gardening]]
-2026-08-25T16:35:31.104+05:30 TRACE 20472 --- [socialnetwork] [http-nio-8080-exec-1] org.hibernate.orm.jdbc.bind              : binding parameter (3:VARCHAR) <- [Somya]
-2026-08-25T16:35:31.104+05:30 TRACE 20472 --- [socialnetwork] [http-nio-8080-exec-1] org.hibernate.orm.jdbc.bind              : binding parameter (4:VARCHAR) <- [dsjh@123]
-2026-08-25T16:35:31.105+05:30 TRACE 20472 --- [socialnetwork] [http-nio-8080-exec-1] org.hibernate.orm.jdbc.bind              : binding parameter (5:VARCHAR) <- [873478]
-2026-08-25T16:35:31.111+05:30 TRACE 20472 --- [socialnetwork] [http-nio-8080-exec-1] org.hibernate.orm.jdbc.bind              : binding parameter (6:VARCHAR) <- [sjhd]
-2026-08-25T16:35:31.113+05:30 TRACE 20472 --- [socialnetwork] [http-nio-8080-exec-1] org.hibernate.orm.jdbc.bind              : binding parameter (7:BIGINT) <- [502]
-2026-08-25T16:35:31.149+05:30 DEBUG 20472 --- [socialnetwork] [http-nio-8080-exec-1] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
-2026-08-25T16:35:31.152+05:30 DEBUG 20472 --- [socialnetwork] [http-nio-8080-exec-1] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [UserData(user_id=502, name=Somya, address=cdbjhcdb: UK, phNo=873478, hobbies=[Music, Gardening], use (truncated)...]
-2026-08-25T16:35:31.157+05:30 DEBUG 20472 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed 201 CREATED
-2026-08-25T16:35:44.995+05:30 DEBUG 20472 --- [socialnetwork] [http-nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : GET "/getAllUsers", parameters={}
-2026-08-25T16:35:44.997+05:30 DEBUG 20472 --- [socialnetwork] [http-nio-8080-exec-4] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.abc.socialnetwork.controller.UserController#getUsers()
-2026-08-25T16:35:45.011+05:30 DEBUG 20472 --- [socialnetwork] [http-nio-8080-exec-4] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
-2026-08-25T16:35:45.012+05:30 DEBUG 20472 --- [socialnetwork] [http-nio-8080-exec-4] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [[UserData(user_id=153, name=Rakesh, address=cdbjhcdb: UK, phNo=3872sadbh8738, hobbies=[Music, Garden (truncated)...]
-2026-08-25T16:35:45.014+05:30 DEBUG 20472 --- [socialnetwork] [http-nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
-2026-08-25T16:36:28.169+05:30 DEBUG 20472 --- [socialnetwork] [http-nio-8080-exec-8] o.s.web.servlet.DispatcherServlet        : POST "/registeruser", parameters={}
-2026-08-25T16:36:28.170+05:30 DEBUG 20472 --- [socialnetwork] [http-nio-8080-exec-8] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.abc.socialnetwork.controller.UserController#addUser(UserData)
-2026-08-25T16:36:28.172+05:30 DEBUG 20472 --- [socialnetwork] [http-nio-8080-exec-8] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to [UserData(user_id=0, name=Shreeya, address=cdbjhcdb: UK, phNo=878912089, hobbies=[Music, Gardening],  (truncated)...]
-2026-08-25T16:36:28.175+05:30 TRACE 20472 --- [socialnetwork] [http-nio-8080-exec-8] org.hibernate.orm.jdbc.bind              : binding parameter (1:VARCHAR) <- [cdbjhcdb: UK]
-2026-08-25T16:36:28.176+05:30 TRACE 20472 --- [socialnetwork] [http-nio-8080-exec-8] org.hibernate.orm.jdbc.bind              : binding parameter (2:JSON_ARRAY) <- [[Music, Gardening]]
-2026-08-25T16:36:28.177+05:30 TRACE 20472 --- [socialnetwork] [http-nio-8080-exec-8] org.hibernate.orm.jdbc.bind              : binding parameter (3:VARCHAR) <- [Shreeya]
-2026-08-25T16:36:28.178+05:30 TRACE 20472 --- [socialnetwork] [http-nio-8080-exec-8] org.hibernate.orm.jdbc.bind              : binding parameter (4:VARCHAR) <- [dshj@123]
-2026-08-25T16:36:28.178+05:30 TRACE 20472 --- [socialnetwork] [http-nio-8080-exec-8] org.hibernate.orm.jdbc.bind              : binding parameter (5:VARCHAR) <- [878912089]
-2026-08-25T16:36:28.179+05:30 TRACE 20472 --- [socialnetwork] [http-nio-8080-exec-8] org.hibernate.orm.jdbc.bind              : binding parameter (6:VARCHAR) <- [iujds]
-2026-08-25T16:36:28.179+05:30 TRACE 20472 --- [socialnetwork] [http-nio-8080-exec-8] org.hibernate.orm.jdbc.bind              : binding parameter (7:BIGINT) <- [503]
-2026-08-25T16:36:28.200+05:30 DEBUG 20472 --- [socialnetwork] [http-nio-8080-exec-8] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
-2026-08-25T16:36:28.201+05:30 DEBUG 20472 --- [socialnetwork] [http-nio-8080-exec-8] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [UserData(user_id=503, name=Shreeya, address=cdbjhcdb: UK, phNo=878912089, hobbies=[Music, Gardening] (truncated)...]
-2026-08-25T16:36:28.203+05:30 DEBUG 20472 --- [socialnetwork] [http-nio-8080-exec-8] o.s.web.servlet.DispatcherServlet        : Completed 201 CREATED
-2026-08-25T16:36:38.725+05:30 DEBUG 20472 --- [socialnetwork] [http-nio-8080-exec-6] o.s.web.servlet.DispatcherServlet        : GET "/getAllUsers", parameters={}
-2026-08-25T16:36:38.725+05:30 DEBUG 20472 --- [socialnetwork] [http-nio-8080-exec-6] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.abc.socialnetwork.controller.UserController#getUsers()
-2026-08-25T16:36:38.743+05:30 DEBUG 20472 --- [socialnetwork] [http-nio-8080-exec-6] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
-2026-08-25T16:36:38.744+05:30 DEBUG 20472 --- [socialnetwork] [http-nio-8080-exec-6] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [[UserData(user_id=153, name=Rakesh, address=cdbjhcdb: UK, phNo=3872sadbh8738, hobbies=[Music, Garden (truncated)...]
-2026-08-25T16:36:38.748+05:30 DEBUG 20472 --- [socialnetwork] [http-nio-8080-exec-6] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
-2026-08-25T16:37:47.183+05:30 DEBUG 20472 --- [socialnetwork] [http-nio-8080-exec-9] o.s.web.servlet.DispatcherServlet        : POST "/registeruser", parameters={}
-2026-08-25T16:37:47.184+05:30 DEBUG 20472 --- [socialnetwork] [http-nio-8080-exec-9] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.abc.socialnetwork.controller.UserController#addUser(UserData)
-2026-08-25T16:37:47.186+05:30 DEBUG 20472 --- [socialnetwork] [http-nio-8080-exec-9] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to [UserData(user_id=0, name=arun, address=cdbjhcdb: UK, phNo=323434, hobbies=[Music, Gardening], userNa (truncated)...]
-2026-08-25T16:37:47.191+05:30 TRACE 20472 --- [socialnetwork] [http-nio-8080-exec-9] org.hibernate.orm.jdbc.bind              : binding parameter (1:VARCHAR) <- [cdbjhcdb: UK]
-2026-08-25T16:37:47.192+05:30 TRACE 20472 --- [socialnetwork] [http-nio-8080-exec-9] org.hibernate.orm.jdbc.bind              : binding parameter (2:JSON_ARRAY) <- [[Music, Gardening]]
-2026-08-25T16:37:47.193+05:30 TRACE 20472 --- [socialnetwork] [http-nio-8080-exec-9] org.hibernate.orm.jdbc.bind              : binding parameter (3:VARCHAR) <- [arun]
-2026-08-25T16:37:47.193+05:30 TRACE 20472 --- [socialnetwork] [http-nio-8080-exec-9] org.hibernate.orm.jdbc.bind              : binding parameter (4:VARCHAR) <- [dshj@123]
-2026-08-25T16:37:47.193+05:30 TRACE 20472 --- [socialnetwork] [http-nio-8080-exec-9] org.hibernate.orm.jdbc.bind              : binding parameter (5:VARCHAR) <- [323434]
-2026-08-25T16:37:47.194+05:30 TRACE 20472 --- [socialnetwork] [http-nio-8080-exec-9] org.hibernate.orm.jdbc.bind              : binding parameter (6:VARCHAR) <- [hsah]
-2026-08-25T16:37:47.194+05:30 TRACE 20472 --- [socialnetwork] [http-nio-8080-exec-9] org.hibernate.orm.jdbc.bind              : binding parameter (7:BIGINT) <- [504]
-2026-08-25T16:37:47.219+05:30 DEBUG 20472 --- [socialnetwork] [http-nio-8080-exec-9] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
-2026-08-25T16:37:47.221+05:30 DEBUG 20472 --- [socialnetwork] [http-nio-8080-exec-9] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [UserData(user_id=504, name=arun, address=cdbjhcdb: UK, phNo=323434, hobbies=[Music, Gardening], user (truncated)...]
-2026-08-25T16:37:47.223+05:30 DEBUG 20472 --- [socialnetwork] [http-nio-8080-exec-9] o.s.web.servlet.DispatcherServlet        : Completed 201 CREATED
-2026-08-25T16:38:04.907+05:30 DEBUG 20472 --- [socialnetwork] [http-nio-8080-exec-10] o.s.web.servlet.DispatcherServlet        : GET "/getAllUsers", parameters={}
-2026-08-25T16:38:04.908+05:30 DEBUG 20472 --- [socialnetwork] [http-nio-8080-exec-10] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.abc.socialnetwork.controller.UserController#getUsers()
-2026-08-25T16:38:04.927+05:30 DEBUG 20472 --- [socialnetwork] [http-nio-8080-exec-10] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
-2026-08-25T16:38:04.928+05:30 DEBUG 20472 --- [socialnetwork] [http-nio-8080-exec-10] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [[UserData(user_id=153, name=Rakesh, address=cdbjhcdb: UK, phNo=3872sadbh8738, hobbies=[Music, Garden (truncated)...]
-2026-08-25T16:38:04.929+05:30 DEBUG 20472 --- [socialnetwork] [http-nio-8080-exec-10] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
-2026-08-25T16:41:37.504+05:30  INFO 20472 --- [socialnetwork] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
-2026-08-25T16:41:37.518+05:30  INFO 20472 --- [socialnetwork] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
-2026-08-25T16:41:37.526+05:30  INFO 20472 --- [socialnetwork] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2026-08-25T16:41:37.531+05:30  INFO 20472 --- [socialnetwork] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
-2026-08-25T16:41:37.549+05:30  INFO 20472 --- [socialnetwork] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
-2026-08-25T16:41:47.225+05:30  INFO 10668 --- [socialnetwork] [main] c.a.s.SocialnetworkApplication           : Starting SocialnetworkApplication using Java 24.0.1 with PID 10668 (D:\SoftwareTraining\SpringbootTraining\SpringbootApp\socialnetwork\socialnetwork\target\classes started by HP in D:\SoftwareTraining\SpringbootTraining\SpringbootApp\socialnetwork\socialnetwork)
-2026-08-25T16:41:47.247+05:30 DEBUG 10668 --- [socialnetwork] [main] c.a.s.SocialnetworkApplication           : Running with Spring Boot v4.1.0, Spring v7.0.8
-2026-08-25T16:41:47.252+05:30  INFO 10668 --- [socialnetwork] [main] c.a.s.SocialnetworkApplication           : No active profile set, falling back to 1 default profile: "default"
-2026-08-25T16:41:50.541+05:30  INFO 10668 --- [socialnetwork] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-08-25T16:41:50.692+05:30  INFO 10668 --- [socialnetwork] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 114 ms. Found 1 JPA repository interface.
-2026-08-25T16:41:53.254+05:30  INFO 10668 --- [socialnetwork] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
-2026-08-25T16:41:53.295+05:30  INFO 10668 --- [socialnetwork] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-08-25T16:41:53.295+05:30  INFO 10668 --- [socialnetwork] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.22]
-2026-08-25T16:41:53.453+05:30  INFO 10668 --- [socialnetwork] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 6029 ms
-2026-08-25T16:41:54.904+05:30 DEBUG 10668 --- [socialnetwork] [main] o.s.w.f.ServerHttpObservationFilter      : Filter 'webMvcObservationFilter' configured for use
-2026-08-25T16:41:55.580+05:30  INFO 10668 --- [socialnetwork] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
-2026-08-25T16:41:55.732+05:30  INFO 10668 --- [socialnetwork] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.1.Final
-2026-08-25T16:41:56.981+05:30  INFO 10668 --- [socialnetwork] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-08-25T16:41:57.056+05:30  INFO 10668 --- [socialnetwork] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2026-08-25T16:41:57.460+05:30  INFO 10668 --- [socialnetwork] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@43294e9b
-2026-08-25T16:41:57.463+05:30  INFO 10668 --- [socialnetwork] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2026-08-25T16:41:57.605+05:30  WARN 10668 --- [socialnetwork] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
-2026-08-25T16:41:57.660+05:30  INFO 10668 --- [socialnetwork] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+2026-08-26T16:20:24.072+05:30  INFO 16332 --- [socialnetwork] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-08-26T16:20:24.243+05:30  INFO 16332 --- [socialnetwork] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-08-26T16:20:24.657+05:30  INFO 16332 --- [socialnetwork] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-08-26T16:20:25.303+05:30  WARN 16332 --- [socialnetwork] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-08-26T16:20:25.915+05:30 DEBUG 16332 --- [socialnetwork] [main] s.w.s.m.m.a.RequestMappingHandlerMapping : 8 mappings in 'requestMappingHandlerMapping'
+2026-08-26T16:20:26.014+05:30 DEBUG 16332 --- [socialnetwork] [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2026-08-26T16:20:26.104+05:30 DEBUG 16332 --- [socialnetwork] [main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 2 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-08-26T16:20:26.319+05:30 DEBUG 16332 --- [socialnetwork] [main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 1 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-08-26T16:20:27.121+05:30  INFO 16332 --- [socialnetwork] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-08-26T16:20:27.443+05:30  INFO 16332 --- [socialnetwork] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-08-26T16:20:27.477+05:30  INFO 16332 --- [socialnetwork] [main] c.a.s.SocialnetworkApplication           : Started SocialnetworkApplication in 20.079 seconds (process running for 35.202)
+2026-08-26T16:25:53.738+05:30  INFO 16332 --- [socialnetwork] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-08-26T16:25:53.740+05:30  INFO 16332 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-08-26T16:25:53.742+05:30 DEBUG 16332 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected StandardServletMultipartResolver
+2026-08-26T16:25:53.742+05:30 DEBUG 16332 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected AcceptHeaderLocaleResolver
+2026-08-26T16:25:53.748+05:30 DEBUG 16332 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@818a514
+2026-08-26T16:25:53.750+05:30 DEBUG 16332 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.support.SessionFlashMapManager@35d62807
+2026-08-26T16:25:53.751+05:30 DEBUG 16332 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2026-08-26T16:25:53.752+05:30  INFO 16332 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 11 ms
+2026-08-26T16:25:53.831+05:30 DEBUG 16332 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : GET "/getUser/503", parameters={}
+2026-08-26T16:25:53.876+05:30 DEBUG 16332 --- [socialnetwork] [http-nio-8080-exec-1] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.abc.socialnetwork.controller.UserController#getUser(Long)
+2026-08-26T16:25:54.323+05:30 TRACE 16332 --- [socialnetwork] [http-nio-8080-exec-1] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [503]
+2026-08-26T16:25:54.584+05:30 DEBUG 16332 --- [socialnetwork] [http-nio-8080-exec-1] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2026-08-26T16:25:54.596+05:30 DEBUG 16332 --- [socialnetwork] [http-nio-8080-exec-1] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [Optional[UserData(user_id=503, name=Shreeya, address=dsjhfhksdk,India, phNo=12345678, hobbies=[Watch (truncated)...]
+2026-08-26T16:25:54.942+05:30 DEBUG 16332 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-08-26T16:26:18.914+05:30 DEBUG 16332 --- [socialnetwork] [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : GET "/getUser/600", parameters={}
+2026-08-26T16:26:18.917+05:30 DEBUG 16332 --- [socialnetwork] [http-nio-8080-exec-3] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.abc.socialnetwork.controller.UserController#getUser(Long)
+2026-08-26T16:26:18.926+05:30 TRACE 16332 --- [socialnetwork] [http-nio-8080-exec-3] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [600]
+2026-08-26T16:26:18.945+05:30 DEBUG 16332 --- [socialnetwork] [http-nio-8080-exec-3] .m.m.a.ExceptionHandlerExceptionResolver : Using @ExceptionHandler com.abc.socialnetwork.exceptionhandler.GlobalExceptionHandler#generateResponseForAnyException(Exception, WebRequest)
+2026-08-26T16:26:18.950+05:30 DEBUG 16332 --- [socialnetwork] [http-nio-8080-exec-3] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2026-08-26T16:26:18.951+05:30 DEBUG 16332 --- [socialnetwork] [http-nio-8080-exec-3] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [{timestamp=2026-08-26T10:56:18.949490200Z, status=500, message=No value present}]
+2026-08-26T16:26:18.975+05:30 DEBUG 16332 --- [socialnetwork] [http-nio-8080-exec-3] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [java.util.NoSuchElementException: No value present]
+2026-08-26T16:26:18.977+05:30 DEBUG 16332 --- [socialnetwork] [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Completed 500 INTERNAL_SERVER_ERROR
+2026-08-26T16:28:24.755+05:30  INFO 16332 --- [socialnetwork] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-08-26T16:28:24.778+05:30  INFO 16332 --- [socialnetwork] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-08-26T16:28:24.791+05:30  INFO 16332 --- [socialnetwork] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-08-26T16:28:24.798+05:30  INFO 16332 --- [socialnetwork] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-08-26T16:28:24.822+05:30  INFO 16332 --- [socialnetwork] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-08-26T16:28:39.431+05:30  INFO 9384 --- [socialnetwork] [main] c.a.s.SocialnetworkApplication           : Starting SocialnetworkApplication using Java 24.0.1 with PID 9384 (D:\SoftwareTraining\SpringbootTraining\SpringbootApp\socialnetwork\socialnetwork\target\classes started by HP in D:\SoftwareTraining\SpringbootTraining\SpringbootApp\socialnetwork\socialnetwork)
+2026-08-26T16:28:39.442+05:30 DEBUG 9384 --- [socialnetwork] [main] c.a.s.SocialnetworkApplication           : Running with Spring Boot v4.1.0, Spring v7.0.8
+2026-08-26T16:28:39.447+05:30  INFO 9384 --- [socialnetwork] [main] c.a.s.SocialnetworkApplication           : No active profile set, falling back to 1 default profile: "default"
+2026-08-26T16:28:42.808+05:30  INFO 9384 --- [socialnetwork] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-08-26T16:28:43.000+05:30  INFO 9384 --- [socialnetwork] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 156 ms. Found 1 JPA repository interface.
+2026-08-26T16:28:45.175+05:30  INFO 9384 --- [socialnetwork] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-08-26T16:28:45.236+05:30  INFO 9384 --- [socialnetwork] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-08-26T16:28:45.238+05:30  INFO 9384 --- [socialnetwork] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-08-26T16:28:45.476+05:30  INFO 9384 --- [socialnetwork] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 5796 ms
+2026-08-26T16:28:46.030+05:30 DEBUG 9384 --- [socialnetwork] [main] o.s.w.f.ServerHttpObservationFilter      : Filter 'webMvcObservationFilter' configured for use
+2026-08-26T16:28:46.655+05:30  INFO 9384 --- [socialnetwork] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-08-26T16:28:46.926+05:30  INFO 9384 --- [socialnetwork] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.1.Final
+2026-08-26T16:28:48.844+05:30  INFO 9384 --- [socialnetwork] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-08-26T16:28:48.987+05:30  INFO 9384 --- [socialnetwork] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-08-26T16:28:49.499+05:30  INFO 9384 --- [socialnetwork] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@79c1ccf7
+2026-08-26T16:28:49.505+05:30  INFO 9384 --- [socialnetwork] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-08-26T16:28:49.652+05:30  WARN 9384 --- [socialnetwork] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-08-26T16:28:49.716+05:30  INFO 9384 --- [socialnetwork] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
 	Database JDBC URL [jdbc:mysql://localhost:3306/socialnetworksite?useSSL=false&serverTimezone=UTC]
 	Database driver: MySQL Connector/J
 	Database dialect: MySQLDialect
@@ -208,78 +145,56 @@
 	Pool: DataSourceConnectionProvider
 	Minimum pool size: undefined/unknown
 	Maximum pool size: undefined/unknown
-2026-08-25T16:42:00.248+05:30  INFO 10668 --- [socialnetwork] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-08-25T16:42:00.491+05:30  INFO 10668 --- [socialnetwork] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-08-25T16:42:01.160+05:30  INFO 10668 --- [socialnetwork] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
-2026-08-25T16:42:01.836+05:30  WARN 10668 --- [socialnetwork] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2026-08-25T16:42:02.552+05:30 DEBUG 10668 --- [socialnetwork] [main] s.w.s.m.m.a.RequestMappingHandlerMapping : 7 mappings in 'requestMappingHandlerMapping'
-2026-08-25T16:42:02.881+05:30 DEBUG 10668 --- [socialnetwork] [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
-2026-08-25T16:42:03.002+05:30 DEBUG 10668 --- [socialnetwork] [main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 2 RequestBodyAdvice, 1 ResponseBodyAdvice
-2026-08-25T16:42:03.244+05:30 DEBUG 10668 --- [socialnetwork] [main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 1 @ExceptionHandler, 1 ResponseBodyAdvice
-2026-08-25T16:42:04.074+05:30  INFO 10668 --- [socialnetwork] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
-2026-08-25T16:42:04.413+05:30  INFO 10668 --- [socialnetwork] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
-2026-08-25T16:42:04.442+05:30  INFO 10668 --- [socialnetwork] [main] c.a.s.SocialnetworkApplication           : Started SocialnetworkApplication in 18.864 seconds (process running for 20.19)
-2026-08-25T16:42:23.858+05:30  INFO 10668 --- [socialnetwork] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2026-08-25T16:42:23.860+05:30  INFO 10668 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2026-08-25T16:42:23.861+05:30 DEBUG 10668 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected StandardServletMultipartResolver
-2026-08-25T16:42:23.861+05:30 DEBUG 10668 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected AcceptHeaderLocaleResolver
-2026-08-25T16:42:23.863+05:30 DEBUG 10668 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@1d01fa0c
-2026-08-25T16:42:23.864+05:30 DEBUG 10668 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.support.SessionFlashMapManager@d8751de
-2026-08-25T16:42:23.865+05:30 DEBUG 10668 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
-2026-08-25T16:42:23.866+05:30  INFO 10668 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 6 ms
-2026-08-25T16:42:23.926+05:30 DEBUG 10668 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : GET "/getUser/502", parameters={}
-2026-08-25T16:42:23.949+05:30 DEBUG 10668 --- [socialnetwork] [http-nio-8080-exec-1] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.abc.socialnetwork.controller.UserController#getUser(Long)
-2026-08-25T16:42:24.393+05:30 TRACE 10668 --- [socialnetwork] [http-nio-8080-exec-1] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [502]
-2026-08-25T16:42:24.642+05:30 DEBUG 10668 --- [socialnetwork] [http-nio-8080-exec-1] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
-2026-08-25T16:42:24.678+05:30 DEBUG 10668 --- [socialnetwork] [http-nio-8080-exec-1] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [Optional[UserData(user_id=502, name=Somya, address=cdbjhcdb: UK, phNo=873478, hobbies=[Music, Garden (truncated)...]
-2026-08-25T16:42:24.932+05:30 DEBUG 10668 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
-2026-08-25T16:42:37.453+05:30 DEBUG 10668 --- [socialnetwork] [http-nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : GET "/getUser/503", parameters={}
-2026-08-25T16:42:37.455+05:30 DEBUG 10668 --- [socialnetwork] [http-nio-8080-exec-4] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.abc.socialnetwork.controller.UserController#getUser(Long)
-2026-08-25T16:42:37.460+05:30 TRACE 10668 --- [socialnetwork] [http-nio-8080-exec-4] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [503]
-2026-08-25T16:42:37.466+05:30 DEBUG 10668 --- [socialnetwork] [http-nio-8080-exec-4] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
-2026-08-25T16:42:37.467+05:30 DEBUG 10668 --- [socialnetwork] [http-nio-8080-exec-4] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [Optional[UserData(user_id=503, name=Shreeya, address=cdbjhcdb: UK, phNo=878912089, hobbies=[Music, G (truncated)...]
-2026-08-25T16:42:37.472+05:30 DEBUG 10668 --- [socialnetwork] [http-nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
-2026-08-25T16:42:47.738+05:30 DEBUG 10668 --- [socialnetwork] [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : GET "/getUser/153", parameters={}
-2026-08-25T16:42:47.741+05:30 DEBUG 10668 --- [socialnetwork] [http-nio-8080-exec-3] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.abc.socialnetwork.controller.UserController#getUser(Long)
-2026-08-25T16:42:47.745+05:30 TRACE 10668 --- [socialnetwork] [http-nio-8080-exec-3] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [153]
-2026-08-25T16:42:47.755+05:30 DEBUG 10668 --- [socialnetwork] [http-nio-8080-exec-3] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
-2026-08-25T16:42:47.757+05:30 DEBUG 10668 --- [socialnetwork] [http-nio-8080-exec-3] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [Optional[UserData(user_id=153, name=Rakesh, address=cdbjhcdb: UK, phNo=3872sadbh8738, hobbies=[Music (truncated)...]
-2026-08-25T16:42:47.758+05:30 DEBUG 10668 --- [socialnetwork] [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
-2026-08-25T16:42:59.594+05:30 DEBUG 10668 --- [socialnetwork] [http-nio-8080-exec-7] o.s.web.servlet.DispatcherServlet        : GET "/getUser/504", parameters={}
-2026-08-25T16:42:59.595+05:30 DEBUG 10668 --- [socialnetwork] [http-nio-8080-exec-7] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.abc.socialnetwork.controller.UserController#getUser(Long)
-2026-08-25T16:42:59.601+05:30 TRACE 10668 --- [socialnetwork] [http-nio-8080-exec-7] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [504]
-2026-08-25T16:42:59.611+05:30 DEBUG 10668 --- [socialnetwork] [http-nio-8080-exec-7] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
-2026-08-25T16:42:59.612+05:30 DEBUG 10668 --- [socialnetwork] [http-nio-8080-exec-7] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [Optional[UserData(user_id=504, name=arun, address=cdbjhcdb: UK, phNo=323434, hobbies=[Music, Gardeni (truncated)...]
-2026-08-25T16:42:59.615+05:30 DEBUG 10668 --- [socialnetwork] [http-nio-8080-exec-7] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
-2026-08-25T16:43:14.021+05:30 DEBUG 10668 --- [socialnetwork] [http-nio-8080-exec-6] o.s.web.servlet.DispatcherServlet        : GET "/getUser/600", parameters={}
-2026-08-25T16:43:14.024+05:30 DEBUG 10668 --- [socialnetwork] [http-nio-8080-exec-6] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.abc.socialnetwork.controller.UserController#getUser(Long)
-2026-08-25T16:43:14.029+05:30 TRACE 10668 --- [socialnetwork] [http-nio-8080-exec-6] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [600]
-2026-08-25T16:43:14.033+05:30 DEBUG 10668 --- [socialnetwork] [http-nio-8080-exec-6] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
-2026-08-25T16:43:14.033+05:30 DEBUG 10668 --- [socialnetwork] [http-nio-8080-exec-6] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [Optional.empty]
-2026-08-25T16:43:14.035+05:30 DEBUG 10668 --- [socialnetwork] [http-nio-8080-exec-6] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
-2026-08-25T16:44:03.055+05:30  INFO 10668 --- [socialnetwork] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
-2026-08-25T16:44:03.074+05:30  INFO 10668 --- [socialnetwork] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
-2026-08-25T16:44:03.081+05:30  INFO 10668 --- [socialnetwork] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2026-08-25T16:44:03.085+05:30  INFO 10668 --- [socialnetwork] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
-2026-08-25T16:44:03.098+05:30  INFO 10668 --- [socialnetwork] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
-2026-08-25T16:49:19.000+05:30  INFO 24096 --- [socialnetwork] [main] c.a.s.SocialnetworkApplication           : Starting SocialnetworkApplication using Java 24.0.1 with PID 24096 (D:\SoftwareTraining\SpringbootTraining\SpringbootApp\socialnetwork\socialnetwork\target\classes started by HP in D:\SoftwareTraining\SpringbootTraining\SpringbootApp\socialnetwork\socialnetwork)
-2026-08-25T16:49:19.008+05:30 DEBUG 24096 --- [socialnetwork] [main] c.a.s.SocialnetworkApplication           : Running with Spring Boot v4.1.0, Spring v7.0.8
-2026-08-25T16:49:19.016+05:30  INFO 24096 --- [socialnetwork] [main] c.a.s.SocialnetworkApplication           : No active profile set, falling back to 1 default profile: "default"
-2026-08-25T16:49:21.637+05:30  INFO 24096 --- [socialnetwork] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-08-25T16:49:21.794+05:30  INFO 24096 --- [socialnetwork] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 106 ms. Found 1 JPA repository interface.
-2026-08-25T16:49:23.611+05:30  INFO 24096 --- [socialnetwork] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
-2026-08-25T16:49:23.633+05:30  INFO 24096 --- [socialnetwork] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-08-25T16:49:23.634+05:30  INFO 24096 --- [socialnetwork] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.22]
-2026-08-25T16:49:23.729+05:30  INFO 24096 --- [socialnetwork] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 4557 ms
-2026-08-25T16:49:24.129+05:30 DEBUG 24096 --- [socialnetwork] [main] o.s.w.f.ServerHttpObservationFilter      : Filter 'webMvcObservationFilter' configured for use
-2026-08-25T16:49:24.702+05:30  INFO 24096 --- [socialnetwork] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
-2026-08-25T16:49:24.907+05:30  INFO 24096 --- [socialnetwork] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.1.Final
-2026-08-25T16:49:25.997+05:30  INFO 24096 --- [socialnetwork] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-08-25T16:49:26.064+05:30  INFO 24096 --- [socialnetwork] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2026-08-25T16:49:26.491+05:30  INFO 24096 --- [socialnetwork] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6143b2b1
-2026-08-25T16:49:26.494+05:30  INFO 24096 --- [socialnetwork] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2026-08-25T16:49:26.571+05:30  WARN 24096 --- [socialnetwork] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
-2026-08-25T16:49:26.600+05:30  INFO 24096 --- [socialnetwork] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+2026-08-26T16:28:52.320+05:30  INFO 9384 --- [socialnetwork] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-08-26T16:28:52.465+05:30  INFO 9384 --- [socialnetwork] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-08-26T16:28:52.756+05:30  INFO 9384 --- [socialnetwork] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-08-26T16:28:53.274+05:30  WARN 9384 --- [socialnetwork] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-08-26T16:28:53.839+05:30 DEBUG 9384 --- [socialnetwork] [main] s.w.s.m.m.a.RequestMappingHandlerMapping : 8 mappings in 'requestMappingHandlerMapping'
+2026-08-26T16:28:53.935+05:30 DEBUG 9384 --- [socialnetwork] [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2026-08-26T16:28:54.013+05:30 DEBUG 9384 --- [socialnetwork] [main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 2 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-08-26T16:28:54.188+05:30 DEBUG 9384 --- [socialnetwork] [main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 1 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-08-26T16:28:54.976+05:30  INFO 9384 --- [socialnetwork] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-08-26T16:28:55.286+05:30  INFO 9384 --- [socialnetwork] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-08-26T16:28:55.324+05:30  INFO 9384 --- [socialnetwork] [main] c.a.s.SocialnetworkApplication           : Started SocialnetworkApplication in 17.923 seconds (process running for 19.726)
+2026-08-26T16:29:39.096+05:30  INFO 9384 --- [socialnetwork] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-08-26T16:29:39.096+05:30  INFO 9384 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-08-26T16:29:39.099+05:30 DEBUG 9384 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected StandardServletMultipartResolver
+2026-08-26T16:29:39.100+05:30 DEBUG 9384 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected AcceptHeaderLocaleResolver
+2026-08-26T16:29:39.104+05:30 DEBUG 9384 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@ab3b54
+2026-08-26T16:29:39.106+05:30 DEBUG 9384 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.support.SessionFlashMapManager@47f4dc8d
+2026-08-26T16:29:39.109+05:30 DEBUG 9384 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2026-08-26T16:29:39.110+05:30  INFO 9384 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 11 ms
+2026-08-26T16:29:39.840+05:30 DEBUG 9384 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : GET "/getUser/600", parameters={}
+2026-08-26T16:29:39.889+05:30 DEBUG 9384 --- [socialnetwork] [http-nio-8080-exec-1] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.abc.socialnetwork.controller.UserController#getUser(Long)
+2026-08-26T16:29:40.678+05:30 TRACE 9384 --- [socialnetwork] [http-nio-8080-exec-1] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [600]
+2026-08-26T16:29:40.814+05:30 DEBUG 9384 --- [socialnetwork] [http-nio-8080-exec-1] .m.m.a.ExceptionHandlerExceptionResolver : Using @ExceptionHandler com.abc.socialnetwork.exceptionhandler.GlobalExceptionHandler#handleUserNotFound(UserNotFoundException, WebRequest)
+2026-08-26T16:29:40.855+05:30 DEBUG 9384 --- [socialnetwork] [http-nio-8080-exec-1] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2026-08-26T16:29:40.863+05:30 DEBUG 9384 --- [socialnetwork] [http-nio-8080-exec-1] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [{timestamp=2026-08-26T10:59:40.817452200Z, status=409, error=User is not a valid user, message=null}]
+2026-08-26T16:29:41.047+05:30 DEBUG 9384 --- [socialnetwork] [http-nio-8080-exec-1] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.abc.socialnetwork.customexception.UserNotFoundException]
+2026-08-26T16:29:41.055+05:30 DEBUG 9384 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed 404 NOT_FOUND
+2026-08-26T16:35:14.072+05:30  INFO 9384 --- [socialnetwork] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-08-26T16:35:14.094+05:30  INFO 9384 --- [socialnetwork] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-08-26T16:35:14.106+05:30  INFO 9384 --- [socialnetwork] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-08-26T16:35:14.113+05:30  INFO 9384 --- [socialnetwork] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-08-26T16:35:14.143+05:30  INFO 9384 --- [socialnetwork] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-08-26T16:35:28.133+05:30  INFO 24268 --- [socialnetwork] [main] c.a.s.SocialnetworkApplication           : Starting SocialnetworkApplication using Java 24.0.1 with PID 24268 (D:\SoftwareTraining\SpringbootTraining\SpringbootApp\socialnetwork\socialnetwork\target\classes started by HP in D:\SoftwareTraining\SpringbootTraining\SpringbootApp\socialnetwork\socialnetwork)
+2026-08-26T16:35:28.144+05:30 DEBUG 24268 --- [socialnetwork] [main] c.a.s.SocialnetworkApplication           : Running with Spring Boot v4.1.0, Spring v7.0.8
+2026-08-26T16:35:28.147+05:30  INFO 24268 --- [socialnetwork] [main] c.a.s.SocialnetworkApplication           : No active profile set, falling back to 1 default profile: "default"
+2026-08-26T16:35:31.407+05:30  INFO 24268 --- [socialnetwork] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-08-26T16:35:31.640+05:30  INFO 24268 --- [socialnetwork] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 198 ms. Found 1 JPA repository interface.
+2026-08-26T16:35:34.136+05:30  INFO 24268 --- [socialnetwork] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-08-26T16:35:34.190+05:30  INFO 24268 --- [socialnetwork] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-08-26T16:35:34.191+05:30  INFO 24268 --- [socialnetwork] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-08-26T16:35:34.402+05:30  INFO 24268 --- [socialnetwork] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 6016 ms
+2026-08-26T16:35:34.939+05:30 DEBUG 24268 --- [socialnetwork] [main] o.s.w.f.ServerHttpObservationFilter      : Filter 'webMvcObservationFilter' configured for use
+2026-08-26T16:35:35.587+05:30  INFO 24268 --- [socialnetwork] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-08-26T16:35:35.822+05:30  INFO 24268 --- [socialnetwork] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.1.Final
+2026-08-26T16:35:38.221+05:30  INFO 24268 --- [socialnetwork] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-08-26T16:35:38.330+05:30  INFO 24268 --- [socialnetwork] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-08-26T16:35:38.861+05:30  INFO 24268 --- [socialnetwork] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2474df51
+2026-08-26T16:35:38.866+05:30  INFO 24268 --- [socialnetwork] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-08-26T16:35:39.034+05:30  WARN 24268 --- [socialnetwork] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-08-26T16:35:39.117+05:30  INFO 24268 --- [socialnetwork] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
 	Database JDBC URL [jdbc:mysql://localhost:3306/socialnetworksite?useSSL=false&serverTimezone=UTC]
 	Database driver: MySQL Connector/J
 	Database dialect: MySQLDialect
@@ -291,166 +206,29 @@
 	Pool: DataSourceConnectionProvider
 	Minimum pool size: undefined/unknown
 	Maximum pool size: undefined/unknown
-2026-08-25T16:49:28.090+05:30  INFO 24096 --- [socialnetwork] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-08-25T16:49:28.173+05:30  INFO 24096 --- [socialnetwork] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-08-25T16:49:28.367+05:30  INFO 24096 --- [socialnetwork] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
-2026-08-25T16:49:28.803+05:30  WARN 24096 --- [socialnetwork] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2026-08-25T16:49:29.166+05:30 DEBUG 24096 --- [socialnetwork] [main] s.w.s.m.m.a.RequestMappingHandlerMapping : 7 mappings in 'requestMappingHandlerMapping'
-2026-08-25T16:49:29.249+05:30 DEBUG 24096 --- [socialnetwork] [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
-2026-08-25T16:49:29.309+05:30 DEBUG 24096 --- [socialnetwork] [main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 2 RequestBodyAdvice, 1 ResponseBodyAdvice
-2026-08-25T16:49:29.450+05:30 DEBUG 24096 --- [socialnetwork] [main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 1 @ExceptionHandler, 1 ResponseBodyAdvice
-2026-08-25T16:49:30.021+05:30  INFO 24096 --- [socialnetwork] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
-2026-08-25T16:49:30.197+05:30  INFO 24096 --- [socialnetwork] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
-2026-08-25T16:49:30.218+05:30  INFO 24096 --- [socialnetwork] [main] c.a.s.SocialnetworkApplication           : Started SocialnetworkApplication in 12.585 seconds (process running for 13.805)
-2026-08-25T16:49:40.250+05:30  INFO 24096 --- [socialnetwork] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2026-08-25T16:49:40.251+05:30  INFO 24096 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2026-08-25T16:49:40.252+05:30 DEBUG 24096 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected StandardServletMultipartResolver
-2026-08-25T16:49:40.252+05:30 DEBUG 24096 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected AcceptHeaderLocaleResolver
-2026-08-25T16:49:40.256+05:30 DEBUG 24096 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@48614fb3
-2026-08-25T16:49:40.257+05:30 DEBUG 24096 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.support.SessionFlashMapManager@613f48de
-2026-08-25T16:49:40.259+05:30 DEBUG 24096 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
-2026-08-25T16:49:40.260+05:30  INFO 24096 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 7 ms
-2026-08-25T16:49:40.298+05:30 DEBUG 24096 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : GET "/getUser/600", parameters={}
-2026-08-25T16:49:40.320+05:30 DEBUG 24096 --- [socialnetwork] [http-nio-8080-exec-1] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.abc.socialnetwork.controller.UserController#getUser(Long)
-2026-08-25T16:49:40.701+05:30 TRACE 24096 --- [socialnetwork] [http-nio-8080-exec-1] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [600]
-2026-08-25T16:49:40.758+05:30 DEBUG 24096 --- [socialnetwork] [http-nio-8080-exec-1] .m.m.a.ExceptionHandlerExceptionResolver : Using @ExceptionHandler com.abc.socialnetwork.exceptionhandler.GlobalExceptionHandler#generateResponseForAnyException(Exception, WebRequest)
-2026-08-25T16:49:40.786+05:30 DEBUG 24096 --- [socialnetwork] [http-nio-8080-exec-1] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
-2026-08-25T16:49:40.788+05:30 DEBUG 24096 --- [socialnetwork] [http-nio-8080-exec-1] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [{timestamp=2026-08-25T11:19:40.760922700Z, status=500, message=No value present}]
-2026-08-25T16:49:40.880+05:30 DEBUG 24096 --- [socialnetwork] [http-nio-8080-exec-1] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [java.util.NoSuchElementException: No value present]
-2026-08-25T16:49:40.885+05:30 DEBUG 24096 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed 500 INTERNAL_SERVER_ERROR
-2026-08-25T16:50:21.279+05:30  INFO 24096 --- [socialnetwork] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
-2026-08-25T16:50:21.291+05:30  INFO 24096 --- [socialnetwork] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
-2026-08-25T16:50:21.296+05:30  INFO 24096 --- [socialnetwork] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2026-08-25T16:50:21.300+05:30  INFO 24096 --- [socialnetwork] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
-2026-08-25T16:50:21.312+05:30  INFO 24096 --- [socialnetwork] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
-2026-08-25T16:50:33.411+05:30  INFO 18488 --- [socialnetwork] [main] c.a.s.SocialnetworkApplication           : Starting SocialnetworkApplication using Java 24.0.1 with PID 18488 (D:\SoftwareTraining\SpringbootTraining\SpringbootApp\socialnetwork\socialnetwork\target\classes started by HP in D:\SoftwareTraining\SpringbootTraining\SpringbootApp\socialnetwork\socialnetwork)
-2026-08-25T16:50:33.423+05:30 DEBUG 18488 --- [socialnetwork] [main] c.a.s.SocialnetworkApplication           : Running with Spring Boot v4.1.0, Spring v7.0.8
-2026-08-25T16:50:33.427+05:30  INFO 18488 --- [socialnetwork] [main] c.a.s.SocialnetworkApplication           : No active profile set, falling back to 1 default profile: "default"
-2026-08-25T16:50:36.711+05:30  INFO 18488 --- [socialnetwork] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-08-25T16:50:37.041+05:30  INFO 18488 --- [socialnetwork] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 233 ms. Found 1 JPA repository interface.
-2026-08-25T16:50:39.297+05:30  INFO 18488 --- [socialnetwork] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
-2026-08-25T16:50:39.392+05:30  INFO 18488 --- [socialnetwork] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-08-25T16:50:39.393+05:30  INFO 18488 --- [socialnetwork] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.22]
-2026-08-25T16:50:39.619+05:30  INFO 18488 --- [socialnetwork] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 5999 ms
-2026-08-25T16:50:40.189+05:30 DEBUG 18488 --- [socialnetwork] [main] o.s.w.f.ServerHttpObservationFilter      : Filter 'webMvcObservationFilter' configured for use
-2026-08-25T16:50:40.865+05:30  INFO 18488 --- [socialnetwork] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
-2026-08-25T16:50:41.029+05:30  INFO 18488 --- [socialnetwork] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.1.Final
-2026-08-25T16:50:42.443+05:30  INFO 18488 --- [socialnetwork] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-08-25T16:50:42.550+05:30  INFO 18488 --- [socialnetwork] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2026-08-25T16:50:43.123+05:30  INFO 18488 --- [socialnetwork] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@36ecf9f6
-2026-08-25T16:50:43.129+05:30  INFO 18488 --- [socialnetwork] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2026-08-25T16:50:43.277+05:30  WARN 18488 --- [socialnetwork] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
-2026-08-25T16:50:43.330+05:30  INFO 18488 --- [socialnetwork] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
-	Database JDBC URL [jdbc:mysql://localhost:3306/socialnetworksite?useSSL=false&serverTimezone=UTC]
-	Database driver: MySQL Connector/J
-	Database dialect: MySQLDialect
-	Database version: 8.2
-	Default catalog/schema: socialnetworksite/undefined
-	Autocommit mode: undefined/unknown
-	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
-	JDBC fetch size: none
-	Pool: DataSourceConnectionProvider
-	Minimum pool size: undefined/unknown
-	Maximum pool size: undefined/unknown
-2026-08-25T16:50:45.645+05:30  INFO 18488 --- [socialnetwork] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-08-25T16:50:45.759+05:30  INFO 18488 --- [socialnetwork] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-08-25T16:50:46.014+05:30  INFO 18488 --- [socialnetwork] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
-2026-08-25T16:50:46.482+05:30  WARN 18488 --- [socialnetwork] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2026-08-25T16:50:46.995+05:30 DEBUG 18488 --- [socialnetwork] [main] s.w.s.m.m.a.RequestMappingHandlerMapping : 7 mappings in 'requestMappingHandlerMapping'
-2026-08-25T16:50:47.084+05:30 DEBUG 18488 --- [socialnetwork] [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
-2026-08-25T16:50:47.158+05:30 DEBUG 18488 --- [socialnetwork] [main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 2 RequestBodyAdvice, 1 ResponseBodyAdvice
-2026-08-25T16:50:47.317+05:30 DEBUG 18488 --- [socialnetwork] [main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 1 @ExceptionHandler, 1 ResponseBodyAdvice
-2026-08-25T16:50:47.937+05:30  INFO 18488 --- [socialnetwork] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
-2026-08-25T16:50:48.211+05:30  INFO 18488 --- [socialnetwork] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
-2026-08-25T16:50:48.247+05:30  INFO 18488 --- [socialnetwork] [main] c.a.s.SocialnetworkApplication           : Started SocialnetworkApplication in 16.912 seconds (process running for 19.871)
-2026-08-25T16:50:54.896+05:30  INFO 18488 --- [socialnetwork] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2026-08-25T16:50:54.897+05:30  INFO 18488 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2026-08-25T16:50:54.898+05:30 DEBUG 18488 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected StandardServletMultipartResolver
-2026-08-25T16:50:54.899+05:30 DEBUG 18488 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected AcceptHeaderLocaleResolver
-2026-08-25T16:50:54.903+05:30 DEBUG 18488 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@5ab70df7
-2026-08-25T16:50:54.910+05:30 DEBUG 18488 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.support.SessionFlashMapManager@397b5b2d
-2026-08-25T16:50:54.911+05:30 DEBUG 18488 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
-2026-08-25T16:50:54.913+05:30  INFO 18488 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 15 ms
-2026-08-25T16:50:54.967+05:30 DEBUG 18488 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : GET "/getUser/600", parameters={}
-2026-08-25T16:50:54.994+05:30 DEBUG 18488 --- [socialnetwork] [http-nio-8080-exec-1] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.abc.socialnetwork.controller.UserController#getUser(Long)
-2026-08-25T16:50:55.283+05:30 TRACE 18488 --- [socialnetwork] [http-nio-8080-exec-1] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [600]
-2026-08-25T16:50:55.373+05:30 DEBUG 18488 --- [socialnetwork] [http-nio-8080-exec-1] .m.m.a.ExceptionHandlerExceptionResolver : Using @ExceptionHandler com.abc.socialnetwork.exceptionhandler.GlobalExceptionHandler#generateResponseForAnyException(Exception, WebRequest)
-2026-08-25T16:50:55.403+05:30 DEBUG 18488 --- [socialnetwork] [http-nio-8080-exec-1] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
-2026-08-25T16:50:55.409+05:30 DEBUG 18488 --- [socialnetwork] [http-nio-8080-exec-1] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [{timestamp=2026-08-25T11:20:55.374967600Z, status=500, message=No value present}]
-2026-08-25T16:50:55.511+05:30 DEBUG 18488 --- [socialnetwork] [http-nio-8080-exec-1] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [java.util.NoSuchElementException: No value present]
-2026-08-25T16:50:55.516+05:30 DEBUG 18488 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed 500 INTERNAL_SERVER_ERROR
-2026-08-25T16:51:11.822+05:30 DEBUG 18488 --- [socialnetwork] [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : GET "/getUser/600", parameters={}
-2026-08-25T16:51:11.824+05:30 DEBUG 18488 --- [socialnetwork] [http-nio-8080-exec-3] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.abc.socialnetwork.controller.UserController#getUser(Long)
-2026-08-25T16:51:11.828+05:30 TRACE 18488 --- [socialnetwork] [http-nio-8080-exec-3] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [600]
-2026-08-25T16:51:11.835+05:30 DEBUG 18488 --- [socialnetwork] [http-nio-8080-exec-3] .m.m.a.ExceptionHandlerExceptionResolver : Using @ExceptionHandler com.abc.socialnetwork.exceptionhandler.GlobalExceptionHandler#generateResponseForAnyException(Exception, WebRequest)
-2026-08-25T16:52:02.206+05:30  WARN 18488 --- [socialnetwork] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m18s976ms305µs700ns).
-2026-08-25T16:52:02.213+05:30 DEBUG 18488 --- [socialnetwork] [http-nio-8080-exec-3] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
-2026-08-25T16:52:02.214+05:30 DEBUG 18488 --- [socialnetwork] [http-nio-8080-exec-3] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [{timestamp=2026-08-25T11:22:02.211852900Z, status=500, message=No value present}]
-2026-08-25T16:52:02.231+05:30 DEBUG 18488 --- [socialnetwork] [http-nio-8080-exec-3] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [java.util.NoSuchElementException: No value present]
-2026-08-25T16:52:02.233+05:30 DEBUG 18488 --- [socialnetwork] [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Completed 500 INTERNAL_SERVER_ERROR
-2026-08-25T16:52:02.351+05:30  INFO 18488 --- [socialnetwork] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
-2026-08-25T16:52:02.368+05:30  INFO 18488 --- [socialnetwork] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
-2026-08-25T16:52:02.381+05:30  INFO 18488 --- [socialnetwork] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2026-08-25T16:52:02.387+05:30  INFO 18488 --- [socialnetwork] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
-2026-08-25T16:52:02.414+05:30  INFO 18488 --- [socialnetwork] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
-2026-08-25T16:57:40.776+05:30  INFO 25040 --- [socialnetwork] [main] c.a.s.SocialnetworkApplication           : Starting SocialnetworkApplication using Java 24.0.1 with PID 25040 (D:\SoftwareTraining\SpringbootTraining\SpringbootApp\socialnetwork\socialnetwork\target\classes started by HP in D:\SoftwareTraining\SpringbootTraining\SpringbootApp\socialnetwork\socialnetwork)
-2026-08-25T16:57:40.782+05:30 DEBUG 25040 --- [socialnetwork] [main] c.a.s.SocialnetworkApplication           : Running with Spring Boot v4.1.0, Spring v7.0.8
-2026-08-25T16:57:40.784+05:30  INFO 25040 --- [socialnetwork] [main] c.a.s.SocialnetworkApplication           : No active profile set, falling back to 1 default profile: "default"
-2026-08-25T16:57:43.152+05:30  INFO 25040 --- [socialnetwork] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-08-25T16:57:43.274+05:30  INFO 25040 --- [socialnetwork] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 97 ms. Found 1 JPA repository interface.
-2026-08-25T16:57:44.921+05:30  INFO 25040 --- [socialnetwork] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
-2026-08-25T16:57:44.958+05:30  INFO 25040 --- [socialnetwork] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-08-25T16:57:44.959+05:30  INFO 25040 --- [socialnetwork] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.22]
-2026-08-25T16:57:45.098+05:30  INFO 25040 --- [socialnetwork] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 4112 ms
-2026-08-25T16:57:45.479+05:30 DEBUG 25040 --- [socialnetwork] [main] o.s.w.f.ServerHttpObservationFilter      : Filter 'webMvcObservationFilter' configured for use
-2026-08-25T16:57:45.863+05:30  INFO 25040 --- [socialnetwork] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
-2026-08-25T16:57:46.019+05:30  INFO 25040 --- [socialnetwork] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.1.Final
-2026-08-25T16:57:47.243+05:30  INFO 25040 --- [socialnetwork] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-08-25T16:57:47.323+05:30  INFO 25040 --- [socialnetwork] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2026-08-25T16:57:47.636+05:30  INFO 25040 --- [socialnetwork] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6143b2b1
-2026-08-25T16:57:47.639+05:30  INFO 25040 --- [socialnetwork] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2026-08-25T16:57:47.717+05:30  WARN 25040 --- [socialnetwork] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
-2026-08-25T16:57:47.744+05:30  INFO 25040 --- [socialnetwork] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
-	Database JDBC URL [jdbc:mysql://localhost:3306/socialnetworksite?useSSL=false&serverTimezone=UTC]
-	Database driver: MySQL Connector/J
-	Database dialect: MySQLDialect
-	Database version: 8.2
-	Default catalog/schema: socialnetworksite/undefined
-	Autocommit mode: undefined/unknown
-	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
-	JDBC fetch size: none
-	Pool: DataSourceConnectionProvider
-	Minimum pool size: undefined/unknown
-	Maximum pool size: undefined/unknown
-2026-08-25T16:57:49.130+05:30  INFO 25040 --- [socialnetwork] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-08-25T16:57:49.216+05:30  INFO 25040 --- [socialnetwork] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-08-25T16:57:49.441+05:30  INFO 25040 --- [socialnetwork] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
-2026-08-25T16:57:49.820+05:30  WARN 25040 --- [socialnetwork] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2026-08-25T16:57:50.181+05:30 DEBUG 25040 --- [socialnetwork] [main] s.w.s.m.m.a.RequestMappingHandlerMapping : 7 mappings in 'requestMappingHandlerMapping'
-2026-08-25T16:57:50.264+05:30 DEBUG 25040 --- [socialnetwork] [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
-2026-08-25T16:57:50.322+05:30 DEBUG 25040 --- [socialnetwork] [main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 2 RequestBodyAdvice, 1 ResponseBodyAdvice
-2026-08-25T16:57:50.492+05:30 DEBUG 25040 --- [socialnetwork] [main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 1 @ExceptionHandler, 1 ResponseBodyAdvice
-2026-08-25T16:57:51.036+05:30  INFO 25040 --- [socialnetwork] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
-2026-08-25T16:57:51.228+05:30  INFO 25040 --- [socialnetwork] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
-2026-08-25T16:57:51.263+05:30  INFO 25040 --- [socialnetwork] [main] c.a.s.SocialnetworkApplication           : Started SocialnetworkApplication in 11.857 seconds (process running for 13.075)
-2026-08-25T16:57:59.653+05:30  INFO 25040 --- [socialnetwork] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2026-08-25T16:57:59.654+05:30  INFO 25040 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2026-08-25T16:57:59.656+05:30 DEBUG 25040 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected StandardServletMultipartResolver
-2026-08-25T16:57:59.657+05:30 DEBUG 25040 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected AcceptHeaderLocaleResolver
-2026-08-25T16:57:59.658+05:30 DEBUG 25040 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@44bd7f24
-2026-08-25T16:57:59.659+05:30 DEBUG 25040 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.support.SessionFlashMapManager@6e21c6ed
-2026-08-25T16:57:59.659+05:30 DEBUG 25040 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
-2026-08-25T16:57:59.660+05:30  INFO 25040 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 4 ms
-2026-08-25T16:57:59.694+05:30 DEBUG 25040 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : GET "/getUser/600", parameters={}
-2026-08-25T16:57:59.721+05:30 DEBUG 25040 --- [socialnetwork] [http-nio-8080-exec-1] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.abc.socialnetwork.controller.UserController#getUser(Long)
-2026-08-25T16:57:59.937+05:30 TRACE 25040 --- [socialnetwork] [http-nio-8080-exec-1] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [600]
-2026-08-25T16:58:00.002+05:30 DEBUG 25040 --- [socialnetwork] [http-nio-8080-exec-1] .m.m.a.ExceptionHandlerExceptionResolver : Using @ExceptionHandler com.abc.socialnetwork.exceptionhandler.GlobalExceptionHandler#generateResponseForAnyException(Exception, WebRequest)
-2026-08-25T16:58:00.030+05:30 DEBUG 25040 --- [socialnetwork] [http-nio-8080-exec-1] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
-2026-08-25T16:58:00.033+05:30 DEBUG 25040 --- [socialnetwork] [http-nio-8080-exec-1] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [{timestamp=2026-08-25T11:28:00.004836700Z, status=500, message=No value present}]
-2026-08-25T16:58:00.097+05:30 DEBUG 25040 --- [socialnetwork] [http-nio-8080-exec-1] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [java.util.NoSuchElementException: No value present]
-2026-08-25T16:58:00.099+05:30 DEBUG 25040 --- [socialnetwork] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed 500 INTERNAL_SERVER_ERROR
-2026-08-25T17:12:52.344+05:30  INFO 25040 --- [socialnetwork] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
-2026-08-25T17:12:52.370+05:30  INFO 25040 --- [socialnetwork] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
-2026-08-25T17:12:52.389+05:30  INFO 25040 --- [socialnetwork] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2026-08-25T17:12:52.400+05:30  INFO 25040 --- [socialnetwork] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
-2026-08-25T17:12:52.427+05:30  INFO 25040 --- [socialnetwork] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-08-26T16:35:42.829+05:30  INFO 24268 --- [socialnetwork] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-08-26T16:35:43.054+05:30  INFO 24268 --- [socialnetwork] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-08-26T16:35:43.394+05:30  INFO 24268 --- [socialnetwork] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-08-26T16:35:44.018+05:30  WARN 24268 --- [socialnetwork] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-08-26T16:35:45.083+05:30 DEBUG 24268 --- [socialnetwork] [main] s.w.s.m.m.a.RequestMappingHandlerMapping : 9 mappings in 'requestMappingHandlerMapping'
+2026-08-26T16:35:45.217+05:30 DEBUG 24268 --- [socialnetwork] [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2026-08-26T16:35:45.404+05:30 DEBUG 24268 --- [socialnetwork] [main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 2 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-08-26T16:35:45.887+05:30 DEBUG 24268 --- [socialnetwork] [main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 1 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-08-26T16:35:48.045+05:30  INFO 24268 --- [socialnetwork] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-08-26T16:35:49.041+05:30  INFO 24268 --- [socialnetwork] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-08-26T16:35:49.103+05:30  INFO 24268 --- [socialnetwork] [main] c.a.s.SocialnetworkApplication           : Started SocialnetworkApplication in 22.995 seconds (process running for 24.727)
+2026-08-26T16:36:17.876+05:30  INFO 24268 --- [socialnetwork] [http-nio-8080-exec-4] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-08-26T16:36:17.878+05:30  INFO 24268 --- [socialnetwork] [http-nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-08-26T16:36:17.879+05:30 DEBUG 24268 --- [socialnetwork] [http-nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : Detected StandardServletMultipartResolver
+2026-08-26T16:36:17.880+05:30 DEBUG 24268 --- [socialnetwork] [http-nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : Detected AcceptHeaderLocaleResolver
+2026-08-26T16:36:17.883+05:30 DEBUG 24268 --- [socialnetwork] [http-nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@495e1ad1
+2026-08-26T16:36:17.885+05:30 DEBUG 24268 --- [socialnetwork] [http-nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.support.SessionFlashMapManager@6e70861
+2026-08-26T16:36:17.887+05:30 DEBUG 24268 --- [socialnetwork] [http-nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2026-08-26T16:36:17.889+05:30  INFO 24268 --- [socialnetwork] [http-nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : Completed initialization in 8 ms
+2026-08-26T16:36:17.956+05:30 DEBUG 24268 --- [socialnetwork] [http-nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : DELETE "/deleteuser/503", parameters={}
+2026-08-26T16:36:17.993+05:30 DEBUG 24268 --- [socialnetwork] [http-nio-8080-exec-4] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.abc.socialnetwork.controller.UserController#deleteUser(long)
+2026-08-26T16:36:18.439+05:30 TRACE 24268 --- [socialnetwork] [http-nio-8080-exec-4] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [503]
+2026-08-26T16:36:18.654+05:30 TRACE 24268 --- [socialnetwork] [http-nio-8080-exec-4] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [503]
+2026-08-26T16:36:18.754+05:30 DEBUG 24268 --- [socialnetwork] [http-nio-8080-exec-4] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'text/plain', given [*/*] and supported [text/plain, */*, application/json, application/*+json]
+2026-08-26T16:36:18.762+05:30 DEBUG 24268 --- [socialnetwork] [http-nio-8080-exec-4] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing ["The user is deleted"]
+2026-08-26T16:36:18.788+05:30 DEBUG 24268 --- [socialnetwork] [http-nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : Completed 200 OK

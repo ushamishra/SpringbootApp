@@ -42,8 +42,8 @@ public class UserController {
 
         Optional<UserData> oneUser  = userService.getOneUser(id);
 
-        UserData user = oneUser.get() ;
-        if (user!= null)
+
+        if (oneUser.isPresent())
         return ResponseEntity.status(HttpStatus.OK).body(oneUser);
         else
             throw new UserNotFoundException("This user is not present in our databased");
@@ -79,5 +79,13 @@ public class UserController {
 
 
 //
-//     deleteUser()
+    @DeleteMapping("/deleteuser/{id}")
+   public ResponseEntity  deleteUser(@PathVariable long id){
+
+         userDataInterface.deleteById(id);
+
+         return ResponseEntity.status(HttpStatus.OK).body("The user is deleted");
+
+
+   }
 }
