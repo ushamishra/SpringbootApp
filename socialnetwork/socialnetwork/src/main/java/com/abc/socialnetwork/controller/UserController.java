@@ -5,6 +5,7 @@ import com.abc.socialnetwork.customexception.UserNotFoundException;
 import com.abc.socialnetwork.entities.UserData;
 import com.abc.socialnetwork.repository.UserDataInterface;
 import com.abc.socialnetwork.service.UserService;
+import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.HttpStatusCode;
@@ -54,7 +55,7 @@ public class UserController {
 
 //
      @PostMapping("/registeruser")
-     public ResponseEntity<UserData> addUser(@RequestBody  UserData user){
+     public ResponseEntity<UserData> addUser(@Valid @RequestBody  UserData user){
 
 
 
