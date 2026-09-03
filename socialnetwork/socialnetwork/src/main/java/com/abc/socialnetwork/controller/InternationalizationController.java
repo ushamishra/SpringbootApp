@@ -8,6 +8,8 @@ import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 
+import java.util.Locale;
+
 @RestController
 public class InternationalizationController {
 
@@ -18,9 +20,11 @@ public class InternationalizationController {
 
 
     @GetMapping("/welcome")
-    public String welComeMsg(){
+    public String welComeMsg(@RequestParam(value = "lang", required = false) String lang){
 
-        return messageSource.getMessage("welcome.message", null, LocaleContextHolder.getLocale());
+
+        Locale locale = (lang == null) ? Locale.US : LocaleContextHolder.getLocale();
+        return messageSource.getMessage("welcome.message", null,locale );
 
     }
 }
